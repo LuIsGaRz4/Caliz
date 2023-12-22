@@ -30,42 +30,53 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmMenu));
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.inicioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.archivoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.inventarioToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsMenuVentas = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsHerramientas = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsHerramientasSeguridad = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // menuStrip1
             // 
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.inicioToolStripMenuItem});
+            this.tsMenuItem,
+            this.tsHerramientas});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(734, 24);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
-            // inicioToolStripMenuItem
+            // tsMenuItem
             // 
-            this.inicioToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.archivoToolStripMenuItem,
-            this.inventarioToolStripMenuItem});
-            this.inicioToolStripMenuItem.Name = "inicioToolStripMenuItem";
-            this.inicioToolStripMenuItem.Size = new System.Drawing.Size(48, 20);
-            this.inicioToolStripMenuItem.Text = "Inicio";
+            this.tsMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsMenuVentas});
+            this.tsMenuItem.Name = "tsMenuItem";
+            this.tsMenuItem.Size = new System.Drawing.Size(48, 20);
+            this.tsMenuItem.Text = "Inicio";
             // 
-            // archivoToolStripMenuItem
+            // tsMenuVentas
             // 
-            this.archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
-            this.archivoToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.archivoToolStripMenuItem.Text = "Archivo";
+            this.tsMenuVentas.Name = "tsMenuVentas";
+            this.tsMenuVentas.Size = new System.Drawing.Size(108, 22);
+            this.tsMenuVentas.Text = "Ventas";
+            this.tsMenuVentas.Click += new System.EventHandler(this.tsMenuVentas_Click);
             // 
-            // inventarioToolStripMenuItem
+            // tsHerramientas
             // 
-            this.inventarioToolStripMenuItem.Name = "inventarioToolStripMenuItem";
-            this.inventarioToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.inventarioToolStripMenuItem.Text = "Inventario";
+            this.tsHerramientas.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsHerramientasSeguridad});
+            this.tsHerramientas.Name = "tsHerramientas";
+            this.tsHerramientas.Size = new System.Drawing.Size(90, 20);
+            this.tsHerramientas.Text = "Herramientas";
+            // 
+            // tsHerramientasSeguridad
+            // 
+            this.tsHerramientasSeguridad.Name = "tsHerramientasSeguridad";
+            this.tsHerramientasSeguridad.Size = new System.Drawing.Size(127, 22);
+            this.tsHerramientasSeguridad.Text = "Seguridad";
+            this.tsHerramientasSeguridad.Click += new System.EventHandler(this.tsHerramientasSeguridad_Click);
             // 
             // frmMenu
             // 
@@ -74,10 +85,12 @@
             this.ClientSize = new System.Drawing.Size(734, 366);
             this.Controls.Add(this.menuStrip1);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.IsMdiContainer = true;
             this.MainMenuStrip = this.menuStrip1;
             this.Name = "frmMenu";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Menú";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.menuStrip1.ResumeLayout(false);
             this.menuStrip1.PerformLayout();
             this.ResumeLayout(false);
@@ -88,8 +101,9 @@
         #endregion
 
         private MenuStrip menuStrip1;
-        private ToolStripMenuItem inicioToolStripMenuItem;
-        private ToolStripMenuItem archivoToolStripMenuItem;
-        private ToolStripMenuItem inventarioToolStripMenuItem;
+        private ToolStripMenuItem tsMenuItem;
+        private ToolStripMenuItem tsMenuVentas;
+        private ToolStripMenuItem tsHerramientas;
+        private ToolStripMenuItem tsHerramientasSeguridad;
     }
 }
