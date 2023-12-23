@@ -4,9 +4,11 @@ namespace Sistema.Inventarios
     public partial class frmMenu : Form
     {
         #region Constructor
-        public frmMenu()
+        private string user;
+        public frmMenu(string user)
         {
             InitializeComponent();
+            this.user = user;
         }
         #endregion
 
@@ -16,13 +18,10 @@ namespace Sistema.Inventarios
             // Se utiliza el método genérico para abrir o activar el formulario hijo.
             OpenChildForm<frmSales>();
         }
-        #endregion
 
-        #region Menu.Herramientas
-        private void tsHerramientasSeguridad_Click(object sender, EventArgs e)
+        private void tsSignNewUser_Click_1(object sender, EventArgs e)
         {
-            // Se utiliza el método genérico para abrir o activar el formulario hijo.
-            OpenChildForm<frmSecurity>();
+            OpenChildForm<frmSignUser>();
         }
         #endregion
 

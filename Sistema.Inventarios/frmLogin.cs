@@ -50,41 +50,38 @@ namespace Sistema.Inventarios
             var user = this.txtUser.Text;
             var pass = this.txtPassword.Text;
 
-            bool isValid = true;
-
             if (string.IsNullOrWhiteSpace(user))
             {
                 MessageBox.Show("Se requiere el usuario.");
-                isValid = false;
+                return;
             }
 
             else if (string.IsNullOrWhiteSpace(pass))
             {
                 MessageBox.Show("Se requiere la contraseña");
-                isValid = false;
+                return;
             }
 
-            else if (!ValidateLogin(user, pass))
+            /*else if (!ValidateLogin(user, pass))
             {
                 MessageBox.Show("Usuario o contraseña incorrecta.");
-                isValid = false;
-            }
+                return;
+            }*/
 
-            if (isValid)
-            {
-                frmMenu menu = new();
-                menu.FormClosed += frmMenu_FormClosed;
-                menu.Show();
-
-                this.Hide();
-            }
+            frmMenu menu = new(user);
+            menu.FormClosed += frmMenu_FormClosed;
+            menu.Show();
+            this.Hide();
         }
+        
 
         #region Method Private
         private bool ValidateLogin(string username, string password)
         {
-            // Lógica de validación de login
-            // Devuelve true si las credenciales son válidas, false en caso contrario
+            Security security = new();
+
+            if (!security.PasswordValidation(password, "Procedimiento almacenado que obtenga el hash de la base de datos")) { return false; }
+
             return true;
         }
         #endregion
