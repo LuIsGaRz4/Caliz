@@ -62,11 +62,11 @@ namespace Sistema.Inventarios
                 return;
             }
 
-            /*else if (!ValidateLogin(user, pass))
+            else if (!ValidateLogin(user, pass))
             {
                 MessageBox.Show("Usuario o contraseña incorrecta.");
                 return;
-            }*/
+            }
 
             frmMenu menu = new(user);
             menu.FormClosed += frmMenu_FormClosed;
