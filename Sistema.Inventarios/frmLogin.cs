@@ -1,3 +1,5 @@
+using Sistema.Inventarios.Utilities.Message;
+
 namespace Sistema.Inventarios
 {
     public partial class frmLogin : Form
@@ -52,21 +54,21 @@ namespace Sistema.Inventarios
 
             if (string.IsNullOrWhiteSpace(user))
             {
-                MessageBox.Show("Se requiere el usuario.");
+                MsgBox.ShowInformation("Usuario requerido.");
                 return;
             }
 
             else if (string.IsNullOrWhiteSpace(pass))
             {
-                MessageBox.Show("Se requiere la contraseña");
+                MsgBox.ShowInformation("Contraseña requerida");
                 return;
             }
 
-            else if (!ValidateLogin(user, pass))
-            {
-                MessageBox.Show("Usuario o contraseña incorrecta.");
-                return;
-            }
+            //else if (!ValidateLogin(user, pass))
+            //{
+            //    MsgBox.ShowError("El usuario o contraseña son incorrectas.");
+            //    return;
+            //}
 
             frmMenu menu = new(user);
             menu.FormClosed += frmMenu_FormClosed;

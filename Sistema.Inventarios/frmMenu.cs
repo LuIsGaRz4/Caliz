@@ -9,20 +9,12 @@ namespace Sistema.Inventarios
         {
             InitializeComponent();
             this.user = user;
+            this.tssUser.Text = user;
         }
         #endregion
 
         #region Menu.Inicio
-        private void tsMenuVentas_Click(object sender, EventArgs e)
-        {
-            // Se utiliza el método genérico para abrir o activar el formulario hijo.
-            OpenChildForm<frmSales>();
-        }
 
-        private void tsSignNewUser_Click_1(object sender, EventArgs e)
-        {
-            OpenChildForm<frmSignUser>();
-        }
         #endregion
 
         #region Methods
@@ -53,5 +45,22 @@ namespace Sistema.Inventarios
         }
         #endregion
 
+        private void tsMenuSales_Click(object sender, EventArgs e)
+        {
+            // Se utiliza el método genérico para abrir o activar el formulario hijo.
+            OpenChildForm<frmSales>();
+        }
+
+        private void tsMenuInventory_Click(object sender, EventArgs e)
+        {
+            // Se utiliza el método genérico para abrir o activar el formulario hijo.
+            OpenChildForm<frmInventory>();
+        }
+
+        private void tsRevenueWarehouse_Click(object sender, EventArgs e)
+        {
+            // Se utiliza el método genérico para abrir o activar el formulario hijo.
+            OpenChildForm<frmPurchase>();
+        }
     }
 }

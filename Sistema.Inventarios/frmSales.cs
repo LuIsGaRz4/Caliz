@@ -16,5 +16,16 @@ namespace Sistema.Inventarios
         {
             InitializeComponent();
         }
+
+        private void btnCollectSale_Click(object sender, EventArgs e)
+        {
+            frmMenu frmMenu = this.ParentForm as frmMenu;
+
+            if(frmMenu != null)
+            {
+                frmCollectSale frmsales = new frmCollectSale();
+                frmsales.ShowDialog();  
+            }
+        }
     }
 }
