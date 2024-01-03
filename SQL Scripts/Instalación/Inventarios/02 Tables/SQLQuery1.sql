@@ -1,10 +1,15 @@
-CREATE TABLE [dbo].[Products] (
-    [ProductId]       INT           NOT NULL,
-    [Name]            VARCHAR (32)  NULL,
-    [Description]     VARCHAR (128) NULL,
-    [UnitPrice]       INT           NULL,
-    [UnitMeasurement] VARCHAR (6)   NULL,
-    [CurrentStock]    INT           NULL,
-    [LastDate]        DATETIME      NULL,
-    PRIMARY KEY CLUSTERED ([ProductId] ASC)
-);
+IF NOT EXISTS(SELECT * FROM sys.tables WHERE name='Products' AND schema_id = SCHEMA_ID('dbo'))
+BEGIN
+	CREATE TABLE [dbo].[Products] (
+		[ProductId]				INT				NOT NULL IDENTITY(1,1),
+		[ProductName]			VARCHAR (128)	NULL,
+		[ProductDescription]    VARCHAR (512)	NULL,
+		[UnitMeasurement]		VARCHAR (32)	NULL,
+		[CurrentQuantity]		INT				NULL,
+		[UnitPrice]				DECIMAL(18,2)	NULL,		
+		[CurrentStock]			INT				NULL,
+		[Barcode]				VARCHAR(128)	NULL,
+		[LastDate]				DATETIME		DEFAULT GETDATE()		
+		PRIMARY KEY CLUSTERED ([ProductId] ASC)
+	);
+END
