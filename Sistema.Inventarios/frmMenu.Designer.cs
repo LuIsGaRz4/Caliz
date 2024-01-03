@@ -34,8 +34,12 @@ namespace Sistema.Inventarios
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.tsMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tsMenuSales = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsShopping = new System.Windows.Forms.ToolStripMenuItem();
             this.tsMenuInventory = new System.Windows.Forms.ToolStripMenuItem();
             this.tsRevenueWarehouse = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsCustomers = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsSupplierRegistration = new System.Windows.Forms.ToolStripMenuItem();
+            this.tsSignOff = new System.Windows.Forms.ToolStripMenuItem();
             this.tsHerramientas = new System.Windows.Forms.ToolStripMenuItem();
             this.statusStrip1 = new System.Windows.Forms.StatusStrip();
             this.tssLabelUser = new System.Windows.Forms.ToolStripStatusLabel();
@@ -63,8 +67,12 @@ namespace Sistema.Inventarios
             // 
             this.tsMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsMenuSales,
+            this.tsShopping,
             this.tsMenuInventory,
-            this.tsRevenueWarehouse});
+            this.tsRevenueWarehouse,
+            this.tsCustomers,
+            this.tsSupplierRegistration,
+            this.tsSignOff});
             this.tsMenuItem.Name = "tsMenuItem";
             this.tsMenuItem.Size = new System.Drawing.Size(48, 20);
             this.tsMenuItem.Text = "Inicio";
@@ -76,6 +84,14 @@ namespace Sistema.Inventarios
             this.tsMenuSales.Size = new System.Drawing.Size(180, 22);
             this.tsMenuSales.Text = "Ventas";
             this.tsMenuSales.Click += new System.EventHandler(this.tsMenuSales_Click);
+            // 
+            // tsShopping
+            // 
+            this.tsShopping.Image = global::Sistema.Inventarios.Properties.Resources.icons8_carrito_de_compras_48;
+            this.tsShopping.Name = "tsShopping";
+            this.tsShopping.Size = new System.Drawing.Size(180, 22);
+            this.tsShopping.Text = "Compras";
+            this.tsShopping.Click += new System.EventHandler(this.tsShopping_Click);
             // 
             // tsMenuInventory
             // 
@@ -92,6 +108,30 @@ namespace Sistema.Inventarios
             this.tsRevenueWarehouse.Size = new System.Drawing.Size(180, 22);
             this.tsRevenueWarehouse.Text = "Ingresos al Almacén";
             this.tsRevenueWarehouse.Click += new System.EventHandler(this.tsRevenueWarehouse_Click);
+            // 
+            // tsCustomers
+            // 
+            this.tsCustomers.Image = global::Sistema.Inventarios.Properties.Resources.icons8_clientes_48;
+            this.tsCustomers.Name = "tsCustomers";
+            this.tsCustomers.Size = new System.Drawing.Size(180, 22);
+            this.tsCustomers.Text = "Registro de Clientes";
+            this.tsCustomers.Click += new System.EventHandler(this.tsCustomers_Click);
+            // 
+            // tsSupplierRegistration
+            // 
+            this.tsSupplierRegistration.Image = global::Sistema.Inventarios.Properties.Resources.icons8_proveedor_48;
+            this.tsSupplierRegistration.Name = "tsSupplierRegistration";
+            this.tsSupplierRegistration.Size = new System.Drawing.Size(180, 22);
+            this.tsSupplierRegistration.Text = "Alta de Proveedores";
+            this.tsSupplierRegistration.Click += new System.EventHandler(this.tsSupplierRegistration_Click);
+            // 
+            // tsSignOff
+            // 
+            this.tsSignOff.Image = global::Sistema.Inventarios.Properties.Resources.icons8_salida_48;
+            this.tsSignOff.Name = "tsSignOff";
+            this.tsSignOff.Size = new System.Drawing.Size(180, 22);
+            this.tsSignOff.Text = "Cerrar Sesión";
+            this.tsSignOff.Click += new System.EventHandler(this.tsSignOff_Click);
             // 
             // tsHerramientas
             // 
@@ -182,5 +222,9 @@ namespace Sistema.Inventarios
         private ToolStripStatusLabel tssUser;
         private ToolStripStatusLabel tssLabelStatus;
         private InternetStatusStripLabel internetStatusStripLabel;
+        private ToolStripMenuItem tsCustomers;
+        private ToolStripMenuItem tsSupplierRegistration;
+        private ToolStripMenuItem tsShopping;
+        private ToolStripMenuItem tsSignOff;
     }
 }

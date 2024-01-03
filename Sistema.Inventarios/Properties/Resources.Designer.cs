@@ -113,6 +113,26 @@ namespace Sistema.Inventarios.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_carrito_de_compras_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-carrito-de-compras-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_clientes_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-clientes-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_comprar_24 {
             get {
                 object obj = ResourceManager.GetObject("icons8-comprar-24", resourceCulture);
@@ -206,6 +226,26 @@ namespace Sistema.Inventarios.Properties {
         internal static System.Drawing.Bitmap icons8_mover_por_carretilla_60 {
             get {
                 object obj = ResourceManager.GetObject("icons8-mover-por-carretilla-60", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_proveedor_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-proveedor-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_salida_48 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-salida-48", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

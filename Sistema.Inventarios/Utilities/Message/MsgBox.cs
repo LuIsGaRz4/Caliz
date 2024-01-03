@@ -30,5 +30,13 @@ namespace Sistema.Inventarios.Utilities.Message
                 throw new ArgumentNullException(text);
             _ = MessageBox.Show(text, "Warning", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
+
+        public static DialogResult ShowQuestion(string text, string title)
+        {
+            if (string.IsNullOrEmpty(text) || string.IsNullOrWhiteSpace(text))
+                throw new ArgumentNullException(text);
+
+            return MessageBox.Show(text, title, MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+        }
     }
 }

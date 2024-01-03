@@ -1,10 +1,16 @@
 ﻿
+using Sistema.Inventarios.Utilities.Message;
+
 namespace Sistema.Inventarios
 {
     public partial class frmMenu : Form
     {
         #region Constructor
         private string user;
+        
+        // Lista para almacenar referencias a formularios abiertos
+        private List<Form> openforms = new();
+
         public frmMenu(string user)
         {
             InitializeComponent();
@@ -37,8 +43,8 @@ namespace Sistema.Inventarios
             }
 
             // El from no está abierto, lo crea y abre uno nuevo.
-            T childForm = new T();
-
+            T childForm = new();
+            openforms.Add(childForm);
             // Establece el formulario principal como el contenedor MDI
             childForm.MdiParent = this;
             childForm.Show();
@@ -53,14 +59,46 @@ namespace Sistema.Inventarios
 
         private void tsMenuInventory_Click(object sender, EventArgs e)
         {
-            // Se utiliza el método genérico para abrir o activar el formulario hijo.
             OpenChildForm<frmInventory>();
         }
 
         private void tsRevenueWarehouse_Click(object sender, EventArgs e)
         {
-            // Se utiliza el método genérico para abrir o activar el formulario hijo.
             OpenChildForm<frmPurchase>();
+        }
+
+        private void tsCustomers_Click(object sender, EventArgs e)
+        {            
+            OpenChildForm<frmCustomers>();
+        }
+
+        private void tsSupplierRegistration_Click(object sender, EventArgs e)
+        {
+            OpenChildForm<frmSupplierRegistration>();
+        }
+
+        private void tsShopping_Click(object sender, EventArgs e)
+        {
+            OpenChildForm<frmShopping>();
+        }
+
+        private void tsSignOff_Click(object sender, EventArgs e)
+        {
+            // Preguntamos al usuario si realmente desea cerrar la sesión.
+            var result = MsgBox.ShowQuestion("¿Está seguro de que desea cerrar la sesión?", "Cerrar Sesión");
+            
+            if(result == DialogResult.Yes)
+            {
+                // Cerramos primero todos los formularios abiertos y se procede a liberar recursos.
+                foreach (Form form in openforms)
+                {
+                    form.Close();
+                    form.Dispose();
+                }
+
+                // Salir de la aplicación
+                Application.Exit();
+            }
         }
     }
 }
