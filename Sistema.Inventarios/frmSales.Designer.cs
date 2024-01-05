@@ -45,6 +45,10 @@
             this.lblTotalSale = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnCollectSale = new System.Windows.Forms.Button();
+            this.dgvtCantidad = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvtNombre = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvtPrecioUnitario = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.dgvtTotal = new System.Windows.Forms.DataGridViewTextBoxColumn();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListProducts)).BeginInit();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
@@ -80,12 +84,22 @@
             // 
             // dgvListProducts
             // 
+            this.dgvListProducts.AllowUserToAddRows = false;
+            this.dgvListProducts.AllowUserToDeleteRows = false;
             this.dgvListProducts.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvListProducts.BackgroundColor = System.Drawing.Color.White;
+            this.dgvListProducts.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvListProducts.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvListProducts.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.dgvtCantidad,
+            this.dgvtNombre,
+            this.dgvtPrecioUnitario,
+            this.dgvtTotal});
             this.dgvListProducts.Location = new System.Drawing.Point(12, 86);
             this.dgvListProducts.Name = "dgvListProducts";
+            this.dgvListProducts.ReadOnly = true;
             this.dgvListProducts.RowTemplate.Height = 25;
             this.dgvListProducts.Size = new System.Drawing.Size(845, 207);
             this.dgvListProducts.TabIndex = 4;
@@ -143,6 +157,7 @@
             this.button2.Text = "ENTER - Agregar Producto";
             this.button2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
             this.button2.UseVisualStyleBackColor = true;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // lblTotalProducts
             // 
@@ -253,6 +268,33 @@
             this.btnCollectSale.UseVisualStyleBackColor = true;
             this.btnCollectSale.Click += new System.EventHandler(this.btnCollectSale_Click);
             // 
+            // dgvtCantidad
+            // 
+            this.dgvtCantidad.HeaderText = "Cantidad";
+            this.dgvtCantidad.Name = "dgvtCantidad";
+            this.dgvtCantidad.ReadOnly = true;
+            // 
+            // dgvtNombre
+            // 
+            this.dgvtNombre.HeaderText = "Nombre";
+            this.dgvtNombre.Name = "dgvtNombre";
+            this.dgvtNombre.ReadOnly = true;
+            this.dgvtNombre.Width = 300;
+            // 
+            // dgvtPrecioUnitario
+            // 
+            this.dgvtPrecioUnitario.HeaderText = "Precio";
+            this.dgvtPrecioUnitario.Name = "dgvtPrecioUnitario";
+            this.dgvtPrecioUnitario.ReadOnly = true;
+            this.dgvtPrecioUnitario.Width = 200;
+            // 
+            // dgvtTotal
+            // 
+            this.dgvtTotal.HeaderText = "Sub Total";
+            this.dgvtTotal.Name = "dgvtTotal";
+            this.dgvtTotal.ReadOnly = true;
+            this.dgvtTotal.Width = 200;
+            // 
             // frmSales
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
@@ -296,5 +338,9 @@
         private Label lblChange;
         private Label label4;
         private Label lblTotal;
+        private DataGridViewTextBoxColumn dgvtCantidad;
+        private DataGridViewTextBoxColumn dgvtNombre;
+        private DataGridViewTextBoxColumn dgvtPrecioUnitario;
+        private DataGridViewTextBoxColumn dgvtTotal;
     }
 }

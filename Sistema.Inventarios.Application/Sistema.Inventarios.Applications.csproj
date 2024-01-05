@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sistema.Inventarios.Common\Sistema.Inventarios.Common.csproj" />
+    <ProjectReference Include="..\Sistema.Inventarios.Data\Sistema.Inventarios.Data.csproj" />
+  </ItemGroup>
+
+</Project>

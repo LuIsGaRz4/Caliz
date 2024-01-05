@@ -49,6 +49,13 @@ namespace Sistema.Inventarios
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
+            ValidateSession();
+        }
+        
+
+        #region Method Private
+        private void ValidateSession()
+        {
             var user = this.txtUser.Text;
             var pass = this.txtPassword.Text;
 
@@ -75,17 +82,18 @@ namespace Sistema.Inventarios
             menu.Show();
             this.Hide();
         }
-        
-
-        #region Method Private
-        private bool ValidateLogin(string username, string password)
-        {
-            Security security = new();
-
-            if (!security.PasswordValidation(password, "Procedimiento almacenado que obtenga el hash de la base de datos")) { return false; }
-
-            return true;
-        }
         #endregion
+
+        private void txtUser_KeyDown(object sender, KeyEventArgs e)
+        {
+            if(e.KeyCode == Keys.Enter)
+                txtPassword.Focus();
+        }
+
+        private void txtPassword_KeyDown(object sender, KeyEventArgs e)
+        {
+            if(e.KeyCode == Keys.Enter)
+                ValidateSession();
+        }
     }
 }

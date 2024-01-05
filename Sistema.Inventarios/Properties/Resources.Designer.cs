@@ -63,6 +63,26 @@ namespace Sistema.Inventarios.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap icons8_actualizar_22 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-actualizar-22", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_actualizar_24 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-actualizar-24", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap icons8_añadir_24 {
             get {
                 object obj = ResourceManager.GetObject("icons8-añadir-24", resourceCulture);
@@ -96,6 +116,26 @@ namespace Sistema.Inventarios.Properties {
         internal static System.Drawing.Bitmap icons8_búsqueda_48 {
             get {
                 object obj = ResourceManager.GetObject("icons8-búsqueda-48", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_cancelar_20 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-cancelar-20", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap icons8_cancelar_22 {
+            get {
+                object obj = ResourceManager.GetObject("icons8-cancelar-22", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

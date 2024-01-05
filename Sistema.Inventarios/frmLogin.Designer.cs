@@ -73,6 +73,7 @@
             this.txtUser.UseSpecialChar = false;
             this.txtUser.WaterMarkColors = System.Drawing.Color.Gray;
             this.txtUser.WaterMarkText = "Usuario";
+            this.txtUser.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtUser_KeyDown);
             // 
             // txtPassword
             // 
@@ -90,6 +91,7 @@
             this.txtPassword.UseSpecialChar = false;
             this.txtPassword.WaterMarkColors = System.Drawing.Color.Gray;
             this.txtPassword.WaterMarkText = "Contraseña";
+            this.txtPassword.KeyDown += new System.Windows.Forms.KeyEventHandler(this.txtPassword_KeyDown);
             // 
             // frmLogin
             // 

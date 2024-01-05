@@ -23,9 +23,14 @@ namespace Sistema.Inventarios
 
             if(frmMenu != null)
             {
-                frmCollectSale frmsales = new frmCollectSale();
+                frmCollectSale frmsales = new();
                 frmsales.ShowDialog();  
             }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

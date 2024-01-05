@@ -6,9 +6,13 @@ namespace Sistema.Inventarios
     public partial class frmSignUser : Form
     {
         #region Constructor
+        private readonly Security security;
+
         public frmSignUser()
         {
             InitializeComponent();
+
+            security = new();
         }
         #endregion
 
@@ -40,7 +44,7 @@ namespace Sistema.Inventarios
                 return;
             } 
 
-            Security security = new();
+           
 
             string password = security.HashPassword(txtPassword.Text);
 

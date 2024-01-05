@@ -9,7 +9,11 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sistema.Inventarios.Data", 
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Sistema.Inventarios.Common", "Sistema.Inventarios.Common\Sistema.Inventarios.Common.csproj", "{C9278CC0-DF9C-4F24-BB92-DD246633F81B}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sistema.Inventarios.App", "Sistema.Inventarios.App\Sistema.Inventarios.App.csproj", "{022F934C-E536-4F6D-B650-3EE6FF817E74}"
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Sistema.Inventarios.Setup", "Sistema.Inventarios.Setup\Sistema.Inventarios.Setup.vdproj", "{A2E74C0B-EC89-4F2C-A354-5DA9CEB031AD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sistema.Inventarios.Domain", "Sistema.Inventarios.Domain\Sistema.Inventarios.Domain.csproj", "{CFF8C3B9-A1FC-4CB9-BBD9-3E4492FE5911}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sistema.Inventarios.Applications", "Sistema.Inventarios.Application\Sistema.Inventarios.Applications.csproj", "{51C74879-23FB-4E0C-BF13-6E7DF16717BE}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -29,10 +33,16 @@ Global
 		{C9278CC0-DF9C-4F24-BB92-DD246633F81B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C9278CC0-DF9C-4F24-BB92-DD246633F81B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C9278CC0-DF9C-4F24-BB92-DD246633F81B}.Release|Any CPU.Build.0 = Release|Any CPU
-		{022F934C-E536-4F6D-B650-3EE6FF817E74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{022F934C-E536-4F6D-B650-3EE6FF817E74}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{022F934C-E536-4F6D-B650-3EE6FF817E74}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{022F934C-E536-4F6D-B650-3EE6FF817E74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2E74C0B-EC89-4F2C-A354-5DA9CEB031AD}.Debug|Any CPU.ActiveCfg = Debug
+		{A2E74C0B-EC89-4F2C-A354-5DA9CEB031AD}.Release|Any CPU.ActiveCfg = Release
+		{CFF8C3B9-A1FC-4CB9-BBD9-3E4492FE5911}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CFF8C3B9-A1FC-4CB9-BBD9-3E4492FE5911}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CFF8C3B9-A1FC-4CB9-BBD9-3E4492FE5911}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CFF8C3B9-A1FC-4CB9-BBD9-3E4492FE5911}.Release|Any CPU.Build.0 = Release|Any CPU
+		{51C74879-23FB-4E0C-BF13-6E7DF16717BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51C74879-23FB-4E0C-BF13-6E7DF16717BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51C74879-23FB-4E0C-BF13-6E7DF16717BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51C74879-23FB-4E0C-BF13-6E7DF16717BE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
