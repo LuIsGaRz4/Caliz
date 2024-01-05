@@ -17,12 +17,12 @@ namespace Sistema.Inventarios
         public frmInventory()
         {
             InitializeComponent();
-
+           
             // Inicializa el servicio de productos y lista las unidades de medida y productos
             products = new();
             ListUnitMeasurement();
             ListProducts();
-            btnUpdate.Enabled = false;
+            btnUpdate.Enabled = false;            
         }
         #endregion
 
@@ -220,6 +220,7 @@ namespace Sistema.Inventarios
         /// </summary>
         private void ListUnitMeasurement()
         {
+            Cursor.Current = Cursors.WaitCursor;
             cbUnitMeasurement.Items.Add("Seleccione una opción");
 
             cbUnitMeasurement.Items.Add("Centímetros");
@@ -245,6 +246,7 @@ namespace Sistema.Inventarios
             cbUnitMeasurement.Items.Add("Otros");
 
             cbUnitMeasurement.SelectedIndex = 0;
+            Cursor.Current = Cursors.Default;
         }
 
         /// <summary>
@@ -253,6 +255,7 @@ namespace Sistema.Inventarios
         /// <param name="searchProducts">Texto de búsqueda para filtrar productos.</param>
         private async void ListProducts(string searchProducts = "")
         {
+            Cursor.Current = Cursors.WaitCursor;
             // Limpiar las filas existentes en el DataGridView
             dgvInventoryProducts.Rows.Clear();
 
@@ -284,6 +287,7 @@ namespace Sistema.Inventarios
             {
                 MsgBox.ShowError("No se pudo obtener la lista de productos.");
             }
+            Cursor.Current = Cursors.Default;
         }
 
         /// <summary>
