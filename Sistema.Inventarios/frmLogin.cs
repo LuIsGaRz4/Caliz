@@ -1,3 +1,4 @@
+using Sistema.Inventarios.Utilities;
 using Sistema.Inventarios.Utilities.Message;
 
 namespace Sistema.Inventarios
@@ -47,53 +48,53 @@ namespace Sistema.Inventarios
         }
         #endregion
 
+        #region Event Handlers
+        private void txtUser_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                if (txtUser.TxtIsempty())
+                {
+                    MsgBox.ShowWarning("El campo de usuario no puede estar vacío.");
+                    return;
+                }
+                txtPassword.Focus();
+            }
+        }
+
+        private void txtPassword_KeyDown(object sender, KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Enter)
+            {
+                if (txtPassword.TxtIsempty())
+                {
+                    MsgBox.ShowWarning("El campo de contraseña no puede estar vacío.");
+                    return;
+                }
+                ValidateSession();
+            }
+        }
+
         private void btnLogin_Click(object sender, EventArgs e)
         {
+            if (txtUser.TxtIsempty() || txtPassword.TxtIsempty())
+            {
+                MsgBox.ShowError("El usuario y la contraseña no pueden estar vacíos.");
+                return;
+            }
+
             ValidateSession();
         }
-        
+        #endregion
 
         #region Method Private
         private void ValidateSession()
         {
-            var user = this.txtUser.Text;
-            var pass = this.txtPassword.Text;
-
-            if (string.IsNullOrWhiteSpace(user))
-            {
-                MsgBox.ShowInformation("Usuario requerido.");
-                return;
-            }
-
-            else if (string.IsNullOrWhiteSpace(pass))
-            {
-                MsgBox.ShowInformation("Contraseña requerida");
-                return;
-            }
-
-            //else if (!ValidateLogin(user, pass))
-            //{
-            //    MsgBox.ShowError("El usuario o contraseña son incorrectas.");
-            //    return;
-            //}
-
-            frmMenu menu = new(user);
+            frmMenu menu = new(txtUser.Text);
             menu.FormClosed += frmMenu_FormClosed;
             menu.Show();
             this.Hide();
         }
         #endregion
-
-        private void txtUser_KeyDown(object sender, KeyEventArgs e)
-        {
-            if(e.KeyCode == Keys.Enter)
-                txtPassword.Focus();
-        }
-
-        private void txtPassword_KeyDown(object sender, KeyEventArgs e)
-        {
-            if(e.KeyCode == Keys.Enter)
-                ValidateSession();
-        }
     }
 }
