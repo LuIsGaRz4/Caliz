@@ -9,7 +9,8 @@ BEGIN
 		[UnitPrice]				DECIMAL(18,2)	NULL,		
 		[CurrentStock]			INT				NULL,
 		[Barcode]				VARCHAR(128)	NULL,
-		[LastDate]				DATETIME		DEFAULT GETDATE()		
+		[LastDate]				DATETIME		DEFAULT GETDATE(),
+		[AvailableProduct]		BIT				DEFAULT 1
 		PRIMARY KEY CLUSTERED ([ProductId] ASC)
 	);
 END
