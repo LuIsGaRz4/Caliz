@@ -90,12 +90,12 @@ namespace Sistema.Inventarios
         #region Method Private
         private void ValidateSession()
         {
+            this.Hide();
             MsgBox.ShowInformation("¡Inicio de sesión exitoso!");
 
             frmMenu menu = new(txtUser.Text);
             menu.FormClosed += frmMenu_FormClosed;
             menu.Show();
-            this.Hide();
         }
         #endregion
     }
