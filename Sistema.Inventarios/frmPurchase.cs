@@ -8,6 +8,7 @@ namespace Sistema.Inventarios
     {
 
         #region Constructors
+        readonly PurchasesService purchases;
         readonly ProductsService products;
         private List<Button> buttons;
         private List<TextBox> textBoxes;
@@ -59,7 +60,13 @@ namespace Sistema.Inventarios
 
                 if (result == DialogResult.Yes)
                 {
-                    
+                    await purchases.PurchaseRegistrationAsync(productID, 
+                                                              Convert.ToInt32(txtQuantity.Text),
+                                                              cboMeasurementUnit.SelectedItem.ToString(),
+                                                              Convert.ToInt32(txtPricePurchase.Text),
+                                                              Convert.ToInt32(txtTotalBuy.Text));
+
+                    ClearControls();
                 }
             }
         }

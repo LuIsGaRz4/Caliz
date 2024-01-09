@@ -6,7 +6,7 @@ namespace Sistema.Inventarios.Applications
 {
     
 
-    internal class PurchasesService
+    public class PurchasesService
     {
         private readonly IPurchases purchases;
 
